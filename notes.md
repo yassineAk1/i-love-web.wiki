@@ -1,6 +1,5 @@
 # Spiekbrief midterm semester 3
 
-In sprint 13 werkte ik aan Your Tribe for Life: de squadpage en mijn profile card. In sprint 14 en 15 bouwden we met z'n drieën een tijdlijn en een quiz voor Teylers Museum, op het museumplatform van Q42. Daarnaast was ik de hele periode mentor van eerstejaars.
 
 ---
 
