@@ -149,15 +149,6 @@ In de compositieworkshop tekenden we ons ontwerp als wireframe op het bord. Na d
 
 Het [[datamodel](https://github.com/fdnd-agency/q42museumplatform/issues/25#issuecomment-6549869515)](https://github.com/fdnd-agency/q42museumplatform/issues/25#issuecomment-6549869515) heb ik uitgetekend om te snappen hoe de data in elkaar zit. Voor de sprint review van 8 oktober zetten we twee ontwerpen naast elkaar, zodat Q42 kon kiezen.
 
-Zo werkt mijn quiz:
-
-```
-Directus → load (+page.server.js) → +page.svelte → Quiz → QuizQuestion → AnswerOption
-
-Klik op Controleer:
-  met JS    → preventDefault → chosenKey in de browser → uitleg (geen request)
-  zonder JS → POST ?/checkAnswer → action → form → checkedKey → zelfde uitleg
-```
 
 ### 3.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij tools en frameworks
 **Portflow:** S13 REST, S13 Creative coding, S13 Layout & Components, S15 Component, S15 Quiz zonder JS
